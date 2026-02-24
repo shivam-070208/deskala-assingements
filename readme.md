@@ -9,7 +9,7 @@ This repository contains solutions to tasks provided as part of the Deskala Soft
 To get started, you need to clone this repository to your local machine. Use the following commands:
 
 ```bash
-git clone https://github.com/shivam-070208/Deskala-week1.git
+git clone https://github.com/shivam-070208/deskala-assingements.git
 cd Deskala-week1/dsa-homework
 ```
 
